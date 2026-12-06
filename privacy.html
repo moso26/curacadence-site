@@ -173,7 +173,7 @@
 
   <h2>Clinic deployments and patient data</h2>
   <p>
-    Each clinic that uses CadenceOS runs on a fully isolated instance: its own database, its own authentication, its own subdomain. Patient data stored within a clinic's CadenceOS deployment is the responsibility of that clinic. CURA LLC acts as a Business Associate under HIPAA and executes a BAA with each clinic prior to launch.
+    Each clinic that uses CadenceOS has its own subdomain and clinician accounts on a shared platform hosted on AWS. Every patient record is tied to its clinic and access is checked on every request. Patient data stored by a clinic is the responsibility of that clinic. CURA LLC acts as a Business Associate under HIPAA and executes a BAA with each clinic prior to launch.
   </p>
   <p>
     Patient data is never shared between clinics, never used to train models or populate shared protocol libraries, and never accessible to CURA LLC staff except as required to perform agreed hosting and support services.
